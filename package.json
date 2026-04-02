@@ -1,0 +1,48 @@
+{
+  "name": "codemend-mcp",
+  "version": "0.1.0",
+  "description": "Codemend MCP server \u2014 connect Claude Code and AI tools to your production error monitoring",
+  "bin": {
+    "codemend-mcp": "dist/index.js"
+  },
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "prepublishOnly": "npm run build",
+    "start": "node dist/index.js"
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "codemend",
+    "ai",
+    "error-monitoring",
+    "claude",
+    "production-errors",
+    "bug-fix",
+    "claude-code"
+  ],
+  "author": "Knod, Inc.",
+  "license": "MIT",
+  "homepage": "https://codemend.ai",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Codemend/mcp"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "zod": "^3.25 || ^4.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0",
+    "@types/node": "^20.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
